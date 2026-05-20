@@ -1,0 +1,8 @@
+print("welcome to the game")
+print("you are a detective trying to solve a murder")
+print("you are in a room with a table and a chair")
+print("you see a note on the table")
+print("you pick up the note")
+print("the note says 'the murder was committed at 10:00 AM'")
+print("you know that the murder was committed at 10:00 AM")
+print("you know that the murder was committed at 10:00 AM")
